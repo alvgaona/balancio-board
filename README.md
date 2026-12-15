@@ -21,8 +21,6 @@ The board carries the robot's brains, motor drive and power.
 - 2S battery protection
 - Soft-latch power switch, with the power button on the left edge
 
-Rev 1.0 was built by JLCPCB and works. Rev 1.1 replaces its slide switch with the soft latch.
-
 ## Layout
 
 - `hw/`: the design, edited in KiCad 10. This is the source of truth.
